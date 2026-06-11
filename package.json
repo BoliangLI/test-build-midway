@@ -1,0 +1,1 @@
+{"name":"test-midway","private":true,"scripts":{"build":"mwtsc --cleanOutDir"},"dependencies":{"@midwayjs/core":"^3","@midwayjs/koa":"^3","@midwayjs/decorator":"^3"},"devDependencies":{"mwtsc":"^1","typescript":"^5"}}
